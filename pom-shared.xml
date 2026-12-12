@@ -43,7 +43,7 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <camel.version>4.23.0</camel.version>
+        <camel.version>4.22.3</camel.version>
         <snowflake.jdbc.version>4.3.4</snowflake.jdbc.version>
         <hikaricp.version>7.1.0</hikaricp.version>
         <jackson.version>2.22.3</jackson.version>
